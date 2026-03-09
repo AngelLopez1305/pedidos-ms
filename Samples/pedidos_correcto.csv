@@ -1,0 +1,5 @@
+numeroPedido,clienteId,fechaEntrega,estado,zonaEntrega,requiereRefrigeracion
+P001,CLI-123,2025-08-10,PENDIENTE,ZONA1,true
+P002,CLI-456,2025-08-12,CONFIRMADO,ZONA2,false
+P003,CLI-789,2025-08-15,ENTREGADO,ZONA3,true
+P004,CLI-123,2025-08-20,PENDIENTE,ZONA1,false

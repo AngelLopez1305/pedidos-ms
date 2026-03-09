@@ -1,0 +1,112 @@
+{
+  "info": {
+    "_postman_id": "5bc782db-1f87-44f6-9e15-1a7f8218f5df",
+    "name": "PruebaTecnicaPostman",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "40740816"
+  },
+  "item": [
+    {
+      "name": "JSWT_Register",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "client_id",
+              "value": "pedidos-client",
+              "type": "text",
+              "uuid": "0f8503dc-1925-4fc7-8f8d-0c1c554eece0"
+            },
+            {
+              "key": "username",
+              "value": "testuser",
+              "type": "text",
+              "uuid": "386bae53-ec74-4588-bf6a-fb5dd63fd537"
+            },
+            {
+              "key": "password",
+              "value": "testpass",
+              "type": "text",
+              "uuid": "30750bd6-ddf4-4366-af2f-8ead09631f09"
+            },
+            {
+              "key": "grant_type",
+              "value": "password",
+              "type": "text",
+              "uuid": "561779ab-11b9-4cb3-a276-47eb2c8f79b6"
+            }
+          ]
+        },
+        "url": {
+          "raw": "http://localhost:8081/realms/pedidos-realm/protocol/openid-connect/token",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8081",
+          "path": [
+            "realms",
+            "pedidos-realm",
+            "protocol",
+            "openid-connect",
+            "token"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "CargarCSV",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{access_token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Idempotency-Key",
+            "value": "95632",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "file",
+              "type": "file",
+              "uuid": "57af289b-c0b7-4b3f-9b8d-50e634a80ac8",
+              "value": null
+            }
+          ]
+        },
+        "url": {
+          "raw": "http://localhost:8080/pedidos/cargar",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "pedidos",
+            "cargar"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+CREATE TABLE clientes (
+    id VARCHAR(50) PRIMARY KEY,
+    activo BOOLEAN NOT NULL
+);

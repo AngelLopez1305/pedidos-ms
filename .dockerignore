@@ -1,0 +1,42 @@
+# Entorno de desarrollo
+.idea/
+*.iml
+*.iws
+*.ipr
+.settings/
+.classpath
+.project
+.springBeans
+.mvn/
+mvnw
+mvnw.cmd
+
+# Compilación y dependencias
+target/
+*.jar
+*.war
+*.ear
+dependency-reduced-pom.xml
+
+# Logs
+logs/
+*.log
+
+# Archivos de configuración local
+application-local.properties
+application-dev.properties
+application-test.properties
+
+# Git
+.git/
+.gitignore
+.gitattributes
+
+# Docker
+.dockerignore
+Dockerfile
+docker-compose*.yml
+
+# Documentación
+README.md
+LICENSE
